@@ -1,18 +1,28 @@
-
 {
-  "cache_link": "https://github.com/aa-dev77/uzsamp_upd/releases/download/v1/cache.zip",
-  "updated_cache_link": "",
+  "clientVersionCode": 1,
+  "URL_CLIENT": "https://github.com/aa-dev77/uzsamp_upd/releases/download/v1/client.apk",
+  "URL_GAME_FILES": "https://github.com/aa-dev77/uzsamp_upd/releases/download/v1/cache.zip",
+  "URL_GAME_FILES_1": "",
+  "URL_SITE": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_TECH_SUPPORT": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_VK": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_TELEGRAM": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_DISCORD": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_YOUTUBE": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_FORUM": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_DONATE": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_HELP": "https://github.com/aa-dev77/uzsamp_upd",
+  "URL_NEWS": "https://github.com/aa-dev77/uzsamp_upd",
   "servers": [
     {
-      "name": "#1 UZSAMP",
+      "name": "SAMP UZ",
       "ip": "188.127.241.74",
       "port": 1954,
-      "numplayers": 125,
+      "numplayers": 0,
       "maxplayers": 1000,
-      "ping": 45,
+      "ping": 0,
       "online": true
     }
   ],
-  "news": [],
-  "launcher_code": "1"
+  "files": []
 }
