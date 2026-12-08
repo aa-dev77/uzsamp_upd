@@ -1,15 +1,18 @@
+
 {
   "cache_link": "https://www.dropbox.com/scl/fi/hlzg50kwu53dp37ayl51i/cache.zip?rlkey=i91fod0nvhuc0eejkc801ss1u&st=n4ok49ft&dl=1",
   "updated_cache_link": "",
-  "servers":   {
-    "name": "#1 UZSAMP",
-    "ip": "188.127.241.74",
-    "port": 1954,
-    "numplayers": 125,
-    "maxplayers": 1000,
-    "ping": 45,
-    "online": true
-  [],
+  "servers": [
+    {
+      "name": "#1 UZSAMP",
+      "ip": "188.127.241.74",
+      "port": 1954,
+      "numplayers": 125,
+      "maxplayers": 1000,
+      "ping": 45,
+      "online": true
+    }
+  ],
   "news": [],
   "launcher_code": "1"
 }
